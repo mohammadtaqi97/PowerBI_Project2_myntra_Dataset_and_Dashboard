@@ -6,7 +6,7 @@ An interactive two-page Power BI dashboard that analyses **180,000 Myntra orders
 
 [![Watch the walkthrough on YouTube] https://youtu.be/bfS1Y3vVIJM?si=nmLdEYzLDSCY3UNg
 
-▶️ **Video:** https://www.youtube.com/watch?v=YOUR_VIDEO_ID
+▶️ **Video:**(https://youtu.be/bfS1Y3vVIJM?si=nmLdEYzLDSCY3UNg)
 
 > Replace `YOUR_VIDEO_ID` with the ID of your uploaded video.
 
